@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Café Calidad",
+    "slug": "cafe-calidad",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.tuuniversidad.cafecalidad",
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Esta app necesita acceso a la cámara para fotografiar granos y hojas de café."
+        }
+      ]
+    ]
+  }
+}
